@@ -109,6 +109,22 @@ a { color: var(--accent); text-decoration: none; }
 .profile-list dt { width: 90px; flex-shrink: 0; font-weight: 700; }
 .profile-list dd { color: var(--muted); }
 
+/* Timeline */
+.timeline { list-style: none; max-width: 700px; margin-bottom: 8px; }
+.timeline li {
+  position: relative; padding: 0 0 16px 24px; margin-left: 6px;
+  border-left: 2px solid var(--border); color: var(--muted);
+}
+.timeline li:last-child { padding-bottom: 4px; }
+.timeline li::before {
+  content: ""; position: absolute; left: -7px; top: 9px; width: 12px; height: 12px;
+  border-radius: 50%; background: var(--accent-2);
+}
+.timeline .t-date { font-weight: 700; color: var(--text); margin-right: 12px; }
+.sub-title { font-size: 1.15rem; margin: 20px 0 10px; color: var(--accent); }
+.goals-list { margin-left: 1.2em; color: var(--muted); max-width: 700px; }
+.goals-list li { margin-bottom: 5px; }
+
 /* Contact */
 .contact-box { text-align: center; }
 .contact-box .section-title::after { margin-left: auto; margin-right: auto; }

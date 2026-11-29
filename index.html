@@ -15,6 +15,7 @@
       <a href="#works">作品</a>
       <a href="#skills">スキル</a>
       <a href="#about">自己紹介</a>
+      <a href="#history">経緯・目標</a>
       <a href="#contact">連絡先</a>
     </nav>
   </div>
@@ -40,16 +41,17 @@
       <h2 class="section-title">作品</h2>
 
       <article class="work-card reveal">
-        <div class="work-media"><img src="images/farm-game.jpg" alt="2D農場RPG「Nông Trại Miền Tây」のゲーム画面" loading="lazy"></div>
+        <div class="work-media"><img src="images/farm-game.gif" alt="2D農場RPG「Nông Trại Miền Tây」のゲームプレイGIF" loading="lazy"></div>
         <div class="work-body">
           <p class="work-tag">卒業制作 ・ 個人開発</p>
           <h3>2D農場RPG「Nông Trại Miền Tây」</h3>
           <p>ベトナムの農村をテーマにしたブラウザで遊べる2Dゲームです。作物栽培と生き物集めとターン制バトルを組み合わせました。マップは8エリアあり、属性の違う生き物が16種類登場します。天気システムや釣り、料理などの要素も実装しています。データはブラウザに自動保存され、ログインするとFirebaseにも同期されるため、別の端末でも続きから遊べます。</p>
           <ul class="work-points">
+            <li>企画・設計・実装のすべてを一人で担当（卒業制作）</li>
             <li>8エリアのマップと16種類のクリーチャー収集・育成</li>
             <li>ターン制バトル（スキルとクールダウン管理）</li>
             <li>作物栽培と料理、天候システム、釣りミニゲーム</li>
-            <li>ローカル自動セーブと、ログイン時のFirebase同期</li>
+            <li>30秒ごとのローカル自動セーブと、ログイン時のFirebase同期。端末間でデータが競合した場合は、保存時刻（savedAt）が新しい方を優先する</li>
           </ul>
           <p class="tech">使用技術： HTML / CSS / JavaScript / Firebase / SVGアニメーション</p>
           <div class="work-links">
@@ -60,13 +62,14 @@
       </article>
 
       <article class="work-card reveal">
-        <div class="work-media"><img src="images/flashcard-app.jpg" alt="英語フラッシュカードアプリ「Flashcard English Master」の画面" loading="lazy"></div>
+        <div class="work-media"><img src="images/flashcard-app.gif" alt="英語フラッシュカードアプリ「Flashcard English Master」のカードめくりGIF" loading="lazy"></div>
         <div class="work-body">
           <p class="work-tag">個人開発</p>
           <h3>英語フラッシュカードアプリ「Flashcard English Master」</h3>
           <p>自分の英語学習のために作った単語学習アプリです。3Dで回転するフラッシュカードと、間隔反復（SRS）による復習管理で効率よく覚えられるようにしました。穴埋め練習や聞き取り入力、60秒のスピードマッチゲーム、4択クイズなど練習モードも複数実装しています。PWA対応でオフラインでも使えて、スマホにインストールできます。</p>
           <ul class="work-points">
-            <li>間隔反復（SRS）による復習スケジュール管理</li>
+            <li>企画・設計・実装のすべてを一人で担当</li>
+            <li>間隔反復（SRS）による復習スケジュール管理（正答状況に応じて次の復習までの間隔を調整）</li>
             <li>3Dフリップカードと品詞・IPA表示、音声読み上げ（英米の発音切替）</li>
             <li>穴埋め・聞き取り・スピードマッチ・4択クイズの練習モード</li>
             <li>学習ストリークと進捗管理、ダークモード、JSONバックアップ</li>
@@ -91,7 +94,7 @@
             <li>状態フィルタと期間フィルタ（今日・週間・月間・すべて）、ページネーション</li>
             <li>総数・完了数・完了率などの統計表示</li>
             <li>React + Tailwind CSSのUIと、Express + MongooseのREST API</li>
-            <li>オンライン講座（MTikCode）の課題をもとに開発し、MongoDB Atlasへの接続・サーバーレス対応・アカウント機能を自分で実装</li>
+            <li>オンライン講座（MTikCode）の課題をもとに開発し、MongoDB Atlasへの接続・サーバーレス対応・アカウント機能を自分一人で追加実装</li>
           </ul>
           <p class="tech">使用技術： React / Node.js / Express / MongoDB（Mongoose） / Tailwind CSS / Vite / JWT</p>
           <div class="work-links">
@@ -102,12 +105,13 @@
       </article>
 
       <article class="work-card reveal">
-        <div class="work-media"><img src="images/dau-truong-thu.png" alt="2DファンタジーRPG「Đấu Trường Thú」のワールドマップ" loading="lazy"></div>
+        <div class="work-media"><img src="images/dau-truong-thu.gif" alt="2DファンタジーRPG「Đấu Trường Thú」のワールドマップ移動GIF" loading="lazy"></div>
         <div class="work-body">
           <p class="work-tag">個人開発 ・ ゲーム</p>
           <h3>2DファンタジーRPG「Đấu Trường Thú」</h3>
           <p>PythonとPygameで開発した2DファンタジーRPGです。自由に歩けるワールドマップを冒険し、属性を持つモンスターを集めて育てながら、ターン制バトルで8つのゲートのボスに挑みます。ストーリー会話やクエスト、農場での作物栽培まで、RPGの要素を一通り実装しました。</p>
           <ul class="work-points">
+            <li>企画・設計・実装のすべてを一人で担当（ワールドマップ、バトル、ストーリー、セーブ処理）</li>
             <li>自由に移動できるワールドマップ（主人公の男女選択、NPCとの会話）</li>
             <li>6属性×3段階進化、全18種のモンスター収集・育成</li>
             <li>ターン制バトルと属性相性、8ステージのボス戦</li>
@@ -130,6 +134,7 @@
         <div class="skill-box reveal">
           <h3>ゲーム開発</h3>
           <ul>
+            <li>Unity（2Dゲーム制作）</li>
             <li>ゲームループ（入力処理・状態更新・描画）</li>
             <li>ターン制バトルの進行管理（行動順、スキル）</li>
             <li>セーブ・ロードシステム（ローカル保存とクラウド同期）</li>
@@ -186,8 +191,27 @@
       <dl class="profile-list reveal">
         <div><dt>学校</dt><dd>早稲田文理専門学校 Web・アプリ学科（2028年3月卒業予定）</dd></div>
         <div><dt>志望職種</dt><dd>ゲームプログラマ / Webエンジニア</dd></div>
-        <div><dt>興味分野</dt><dd>ゲーム開発、Webアプリ開発、ネットワークセキュリティ</dd></div>
+        <div><dt>興味分野</dt><dd>ゲーム開発、Webアプリ開発、認証とセキュリティ実装</dd></div>
       </dl>
+    </div>
+  </section>
+
+  <section id="history" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">学習の経緯と今後の目標</h2>
+      <ul class="timeline reveal">
+        <li><span class="t-date">2024年4月</span>来日し、JCLI日本語学校に入学</li>
+        <li><span class="t-date">2025年7月</span>日本語能力試験 JLPT N2 合格</li>
+        <li><span class="t-date">2026年4月</span>早稲田文理専門学校 Web・アプリ学科に入学。JavaとWeb開発を学習</li>
+        <li><span class="t-date">2026年</span>個人開発で2Dゲームと英語学習アプリを制作し、GitHubで公開</li>
+      </ul>
+      <h3 class="sub-title">今後の目標</h3>
+      <ul class="goals-list reveal">
+        <li>Unityを学び、ミニゲームを制作してポートフォリオに追加する</li>
+        <li>JLPT N1 を取得する</li>
+        <li>卒業制作（2D農場RPG）を完成させる</li>
+        <li>2028年3月に卒業し、ゲームプログラマとして就職する</li>
+      </ul>
     </div>
   </section>
 
@@ -195,7 +219,7 @@
     <div class="container">
       <h2 class="section-title">Tóm tắt (Tiếng Việt)</h2>
       <div class="about-text reveal">
-        <p>Tôi là Nghĩa (Tran Le Hieu Nghia), sinh viên ngành Web/App tại trường chuyên môn công nghệ thông tin ở Tokyo, dự kiến tốt nghiệp tháng 3/2028, định hướng trở thành lập trình viên game. Ở trường tôi học Java là chính, ngoài giờ tôi tự làm và công khai các dự án cá nhân: game nông trại 2D chạy trên trình duyệt (tự lưu trong máy, đồng bộ Firebase khi đăng nhập), game nhập vai 2D bằng Python/Pygame, ứng dụng học từ vựng tiếng Anh dạng PWA và ứng dụng quản lý công việc full-stack MERN có tài khoản người dùng. Tiếng Nhật đạt JLPT N2, hiện đang sống và học tập tại Nhật Bản.</p>
+        <p>Tôi là Nghĩa (Tran Le Hieu Nghia), sinh viên ngành Web/App tại trường chuyên môn công nghệ thông tin ở Tokyo, dự kiến tốt nghiệp tháng 3/2028, định hướng trở thành lập trình viên game. Ở trường tôi học Java là chính, ngoài giờ tôi tự làm và công khai các dự án cá nhân: game nông trại 2D chạy trên trình duyệt (tự lưu trong máy, đồng bộ Firebase khi đăng nhập), game nhập vai 2D bằng Python/Pygame, ứng dụng học từ vựng tiếng Anh dạng PWA và ứng dụng quản lý công việc full-stack MERN có tài khoản người dùng. Hiện tôi đang học thêm Unity để làm mini game. Tiếng Nhật đạt JLPT N2, hiện đang sống và học tập tại Nhật Bản.</p>
       </div>
     </div>
   </section>
@@ -203,8 +227,9 @@
   <section id="contact" class="section section-alt">
     <div class="container contact-box">
       <h2 class="section-title">連絡先</h2>
-      <p>作品のコードはすべてGitHubで公開しています。</p>
+      <p>作品のコードはすべてGitHubで公開しています。お仕事に関するご連絡はメールでも受け付けています。</p>
       <a class="btn btn-primary" href="https://github.com/nghiamarzc05-hue" target="_blank" rel="noopener">GitHubプロフィール</a>
+      <a class="btn btn-ghost" href="mailto:tlehieunghia@gmail.com">メール：tlehieunghia@gmail.com</a>
     </div>
   </section>
 </main>
