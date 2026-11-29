@@ -53,6 +53,7 @@
             <li>作物栽培と料理、天候システム、釣りミニゲーム</li>
             <li>30秒ごとのローカル自動セーブと、ログイン時のFirebase同期。端末間でデータが競合した場合は、保存時刻（savedAt）が新しい方を優先する</li>
           </ul>
+          <p class="work-kufu"><strong>工夫した点：</strong>セキュリティを見直した際、保存データにパスワードを含めない形に変更し、Firestoreのルールも認証したユーザーだけが読み書きできるよう制限しました。ゲストでも遊べる使いやすさを保ちながら、データの安全性を高められました。</p>
           <p class="tech">使用技術： HTML / CSS / JavaScript / Firebase / SVGアニメーション</p>
           <div class="work-links">
             <a class="btn btn-primary btn-small" href="https://nghiamarzc05-hue.github.io/game_bat_thu/" target="_blank" rel="noopener">デモを遊ぶ</a>
@@ -74,6 +75,7 @@
             <li>穴埋め・聞き取り・スピードマッチ・4択クイズの練習モード</li>
             <li>学習ストリークと進捗管理、ダークモード、JSONバックアップ</li>
           </ul>
+          <p class="work-kufu"><strong>工夫した点：</strong>カードをめくるだけでは復習のタイミングが分かりにくいため、正答・誤答に応じて次回復習までの間隔を変えるSRSを実装しました。さらにPWAとしてオフラインでも開けるようにし、通学中でも学習を続けられるようにしました。</p>
           <p class="tech">使用技術： HTML / CSS / JavaScript / PWA（Service Worker） / Web Speech API / LocalStorage</p>
           <div class="work-links">
             <a class="btn btn-primary btn-small" href="https://flashcard-english-master.netlify.app" target="_blank" rel="noopener">デモを使う</a>
@@ -96,6 +98,7 @@
             <li>React + Tailwind CSSのUIと、Express + MongooseのREST API</li>
             <li>オンライン講座（MTikCode）の課題をもとに開発し、MongoDB Atlasへの接続・サーバーレス対応・アカウント機能を自分一人で追加実装</li>
           </ul>
+          <p class="work-kufu"><strong>工夫した点：</strong>開発中、データベースに接続できない場合にサンプルデータが表示され、本物のデータと区別できない問題がありました。原因を確認し、接続できないときはサンプルを表示せず、サーバーの状態を正直に知らせる形（503を返す）に直しました。あわせて、取得・更新・削除のすべてをログインユーザー単位で制限し、他のユーザーのタスクにアクセスできないようにしました。</p>
           <p class="tech">使用技術： React / Node.js / Express / MongoDB（Mongoose） / Tailwind CSS / Vite / JWT</p>
           <div class="work-links">
             <a class="btn btn-primary btn-small" href="https://todoxm-app.vercel.app" target="_blank" rel="noopener">デモを使う</a>
@@ -118,6 +121,7 @@
             <li>ストーリー会話（タイプライター表示とポートレート）とクエストログ</li>
             <li>クリア後の隠し要素（秘宝の収集と真の最終ボス）</li>
           </ul>
+          <p class="work-kufu"><strong>工夫した点：</strong>後半ステージのボスが強すぎて、シミュレーションでは勝率がほぼ0％になるステージがありました。自動で何百回も戦わせて勝率を測るモンテカルロ法で検証し、その結果をもとにボスの能力値を調整しました。第5ステージだけは、属性相性のペットが必要な関門として、あえて厳しめに残しています。</p>
           <p class="tech">使用技術： Python / Pygame / Pillow</p>
           <div class="work-links">
             <a class="btn btn-primary btn-small" href="https://github.com/nghiamarzc05-hue/dau-truong-thu" target="_blank" rel="noopener">GitHubで見る</a>
@@ -190,7 +194,7 @@
       </div>
       <dl class="profile-list reveal">
         <div><dt>学校</dt><dd>早稲田文理専門学校 Web・アプリ学科（2028年3月卒業予定）</dd></div>
-        <div><dt>志望職種</dt><dd>ゲームプログラマ / Webエンジニア</dd></div>
+        <div><dt>志望職種</dt><dd>ゲームプログラマ（第一志望）／ Webエンジニア（第二志望）</dd></div>
         <div><dt>興味分野</dt><dd>ゲーム開発、Webアプリ開発、認証とセキュリティ実装</dd></div>
       </dl>
     </div>
