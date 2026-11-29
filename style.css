@@ -79,6 +79,11 @@ a { color: var(--accent); text-decoration: none; }
   background: var(--card); border: 1px solid var(--border);
   border-radius: var(--radius); padding: 30px; margin-bottom: 26px;
 }
+.work-media { margin: -30px -30px 20px; }
+.work-media img {
+  width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
 .work-tag { color: var(--accent-2); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em; }
 .work-card h3 { font-size: 1.3rem; margin: 8px 0 12px; }
 .work-card p { color: var(--muted); }
@@ -123,5 +128,6 @@ a { color: var(--accent); text-decoration: none; }
   .skill-grid { grid-template-columns: 1fr; }
   .nav a { margin-left: 14px; font-size: 0.88rem; }
   .work-card { padding: 22px; }
+  .work-media { margin: -22px -22px 18px; }
   .profile-list div { flex-direction: column; gap: 2px; }
 }

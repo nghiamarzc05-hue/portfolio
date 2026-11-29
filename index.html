@@ -40,6 +40,7 @@
       <h2 class="section-title">作品</h2>
 
       <article class="work-card reveal">
+        <div class="work-media"><img src="images/farm-game.jpg" alt="2D農場RPG「Nông Trại Miền Tây」のゲーム画面" loading="lazy"></div>
         <div class="work-body">
           <p class="work-tag">卒業制作 ・ 個人開発</p>
           <h3>2D農場RPG「Nông Trại Miền Tây」</h3>
@@ -59,6 +60,7 @@
       </article>
 
       <article class="work-card reveal">
+        <div class="work-media"><img src="images/flashcard-app.jpg" alt="英語フラッシュカードアプリ「Flashcard English Master」の画面" loading="lazy"></div>
         <div class="work-body">
           <p class="work-tag">個人開発</p>
           <h3>英語フラッシュカードアプリ「Flashcard English Master」</h3>
@@ -78,15 +80,17 @@
       </article>
 
       <article class="work-card reveal">
+        <div class="work-media"><img src="images/todoxm-app.jpg" alt="フルスタックToDoアプリ「TodoXM-app」の画面" loading="lazy"></div>
         <div class="work-body">
-          <p class="work-tag">個人開発 ・ フルスタック</p>
+          <p class="work-tag">フルスタック開発 ・ 講座課題を拡張</p>
           <h3>フルスタックToDoアプリ「TodoXM-app」</h3>
           <p>MERNスタック（MongoDB / Express / React / Node.js）で開発したタスク管理アプリです。フロントエンドとREST APIをVercelに、データベースはMongoDB Atlasにデプロイして、実際に使える状態で公開しています。</p>
           <ul class="work-points">
             <li>タスクのCRUD（追加・その場編集・削除・完了切替）</li>
-            <li>状態フィルタと期間フィルタ（今日・7日間・月間）、ページネーション</li>
+            <li>状態フィルタと期間フィルタ（今日・週間・月間・すべて）、ページネーション</li>
             <li>総数・完了数・完了率などの統計表示</li>
             <li>React + Tailwind CSSのUIと、Express + MongooseのREST API</li>
+            <li>オンライン講座（MTikCode）の課題をもとに開発し、MongoDB Atlasへの接続とサーバーレス対応を自分で実装</li>
           </ul>
           <p class="tech">使用技術： React / Node.js / Express / MongoDB（Mongoose） / Tailwind CSS / Vite</p>
           <div class="work-links">
@@ -97,6 +101,7 @@
       </article>
 
       <article class="work-card reveal">
+        <div class="work-media"><img src="images/dau-truong-thu.png" alt="2DファンタジーRPG「Đấu Trường Thú」のワールドマップ" loading="lazy"></div>
         <div class="work-body">
           <p class="work-tag">個人開発 ・ ゲーム</p>
           <h3>2DファンタジーRPG「Đấu Trường Thú」</h3>
@@ -122,12 +127,21 @@
       <h2 class="section-title">スキル</h2>
       <div class="skill-grid">
         <div class="skill-box reveal">
+          <h3>ゲーム開発</h3>
+          <ul>
+            <li>ゲームループ（入力処理・状態更新・描画）</li>
+            <li>ターン制バトルの進行管理（行動順、スキル）</li>
+            <li>セーブ・ロードシステム（農場ゲームはFirebaseによる自動セーブ）</li>
+            <li>スプライトアニメーション（Pygameで実装）</li>
+          </ul>
+        </div>
+        <div class="skill-box reveal">
           <h3>プログラミング言語</h3>
           <ul>
             <li>Java（学校の中心言語。クラス設計とオブジェクト指向を学習中）</li>
             <li>JavaScript / HTML / CSS（個人開発で使用）</li>
-            <li>Python（Pygameでのゲーム開発で少し経験あり）</li>
-            <li>React / Node.js / Express / MongoDB（フルスタック開発を学習中）</li>
+            <li>Python（Pygameで2D RPG「Đấu Trường Thú」を開発）</li>
+            <li>React / Node.js / Express / MongoDB（MERNスタックでタスク管理アプリを公開）</li>
             <li>Webアプリ制作（学校の授業でWebアプリ開発を実践中）</li>
             <li>アルゴリズムとデータ構造を学習中</li>
           </ul>
@@ -173,6 +187,15 @@
         <div><dt>志望職種</dt><dd>ゲームプログラマ / Webエンジニア</dd></div>
         <div><dt>興味分野</dt><dd>ゲーム開発、Webアプリ開発、ネットワークセキュリティ</dd></div>
       </dl>
+    </div>
+  </section>
+
+  <section id="summary-vi" class="section">
+    <div class="container">
+      <h2 class="section-title">Tóm tắt (Tiếng Việt)</h2>
+      <div class="about-text reveal">
+        <p>Tôi là Nghĩa (Tran Le Hieu Nghia), sinh viên ngành Web/App tại trường chuyên môn công nghệ thông tin ở Tokyo, dự kiến tốt nghiệp tháng 3/2028, định hướng trở thành lập trình viên game. Ở trường tôi học Java là chính, ngoài giờ tôi tự làm và công khai các dự án cá nhân: game nông trại 2D chạy trên trình duyệt (lưu dữ liệu đám mây bằng Firebase), game nhập vai 2D bằng Python/Pygame, ứng dụng học từ vựng tiếng Anh dạng PWA và ứng dụng quản lý công việc full-stack MERN. Tiếng Nhật đạt JLPT N2, hiện đang sống và học tập tại Nhật Bản.</p>
+      </div>
     </div>
   </section>
 
