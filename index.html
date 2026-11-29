@@ -44,12 +44,12 @@
         <div class="work-body">
           <p class="work-tag">卒業制作 ・ 個人開発</p>
           <h3>2D農場RPG「Nông Trại Miền Tây」</h3>
-          <p>ベトナムの農村をテーマにしたブラウザで遊べる2Dゲームです。作物栽培と生き物集めとターン制バトルを組み合わせました。マップは8エリアあり、属性の違う生き物が16種類登場します。天気システムや釣り、料理などの要素も実装しています。データ保存にはFirebaseを使い、ログインすると別の端末でも続きから遊べます。</p>
+          <p>ベトナムの農村をテーマにしたブラウザで遊べる2Dゲームです。作物栽培と生き物集めとターン制バトルを組み合わせました。マップは8エリアあり、属性の違う生き物が16種類登場します。天気システムや釣り、料理などの要素も実装しています。データはブラウザに自動保存され、ログインするとFirebaseにも同期されるため、別の端末でも続きから遊べます。</p>
           <ul class="work-points">
             <li>8エリアのマップと16種類のクリーチャー収集・育成</li>
             <li>ターン制バトル（スキルとクールダウン管理）</li>
             <li>作物栽培と料理、天候システム、釣りミニゲーム</li>
-            <li>Firebaseによるアカウント保存と自動セーブ</li>
+            <li>ローカル自動セーブと、ログイン時のFirebase同期</li>
           </ul>
           <p class="tech">使用技術： HTML / CSS / JavaScript / Firebase / SVGアニメーション</p>
           <div class="work-links">
@@ -131,7 +131,7 @@
           <ul>
             <li>ゲームループ（入力処理・状態更新・描画）</li>
             <li>ターン制バトルの進行管理（行動順、スキル）</li>
-            <li>セーブ・ロードシステム（農場ゲームはFirebaseによる自動セーブ）</li>
+            <li>セーブ・ロードシステム（ローカル保存とクラウド同期）</li>
             <li>スプライトアニメーション（Pygameで実装）</li>
           </ul>
         </div>
@@ -194,7 +194,7 @@
     <div class="container">
       <h2 class="section-title">Tóm tắt (Tiếng Việt)</h2>
       <div class="about-text reveal">
-        <p>Tôi là Nghĩa (Tran Le Hieu Nghia), sinh viên ngành Web/App tại trường chuyên môn công nghệ thông tin ở Tokyo, dự kiến tốt nghiệp tháng 3/2028, định hướng trở thành lập trình viên game. Ở trường tôi học Java là chính, ngoài giờ tôi tự làm và công khai các dự án cá nhân: game nông trại 2D chạy trên trình duyệt (lưu dữ liệu đám mây bằng Firebase), game nhập vai 2D bằng Python/Pygame, ứng dụng học từ vựng tiếng Anh dạng PWA và ứng dụng quản lý công việc full-stack MERN. Tiếng Nhật đạt JLPT N2, hiện đang sống và học tập tại Nhật Bản.</p>
+        <p>Tôi là Nghĩa (Tran Le Hieu Nghia), sinh viên ngành Web/App tại trường chuyên môn công nghệ thông tin ở Tokyo, dự kiến tốt nghiệp tháng 3/2028, định hướng trở thành lập trình viên game. Ở trường tôi học Java là chính, ngoài giờ tôi tự làm và công khai các dự án cá nhân: game nông trại 2D chạy trên trình duyệt (tự lưu trong máy, đồng bộ Firebase khi đăng nhập), game nhập vai 2D bằng Python/Pygame, ứng dụng học từ vựng tiếng Anh dạng PWA và ứng dụng quản lý công việc full-stack MERN. Tiếng Nhật đạt JLPT N2, hiện đang sống và học tập tại Nhật Bản.</p>
       </div>
     </div>
   </section>
