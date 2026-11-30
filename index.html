@@ -94,12 +94,12 @@
             <li>ユーザー登録・ログイン（JWT認証）と、ユーザーごとのデータ分離</li>
             <li>タスクのCRUD（追加・その場編集・削除・完了切替）</li>
             <li>状態フィルタと期間フィルタ（今日・週間・月間・すべて）、ページネーション</li>
-            <li>総数・完了数・完了率などの統計表示</li>
+            <li>進行中・完了の件数表示と、モバイル対応UI・基本PWA（ホーム画面追加）</li>
             <li>React + Tailwind CSSのUIと、Express + MongooseのREST API</li>
-            <li>オンライン講座（MTikCode）の課題をもとに開発し、MongoDB Atlasへの接続・サーバーレス対応・アカウント機能を自分一人で追加実装</li>
+            <li>オンライン講座（MTikCode）の課題をもとに開発し、MongoDB Atlasへの接続・サーバーレス対応・アカウント機能・モバイル最適化を自分一人で追加実装</li>
           </ul>
           <p class="work-kufu"><strong>工夫した点：</strong>開発中、データベースに接続できない場合にサンプルデータが表示され、本物のデータと区別できない問題がありました。原因を確認し、接続できないときはサンプルを表示せず、サーバーの状態を正直に知らせる形（503を返す）に直しました。あわせて、取得・更新・削除のすべてをログインユーザー単位で制限し、他のユーザーのタスクにアクセスできないようにしました。</p>
-          <p class="tech">使用技術： React / Node.js / Express / MongoDB（Mongoose） / Tailwind CSS / Vite / JWT</p>
+          <p class="tech">使用技術： React / Node.js / Express / MongoDB（Mongoose） / Tailwind CSS / Vite / JWT / PWA（Manifest）</p>
           <div class="work-links">
             <a class="btn btn-primary btn-small" href="https://todoxm-app.vercel.app" target="_blank" rel="noopener">デモを使う</a>
             <a class="btn btn-ghost btn-small" href="https://github.com/nghiamarzc05-hue/TodoXM-app" target="_blank" rel="noopener">GitHubで見る</a>
