@@ -94,15 +94,36 @@
             <li>ユーザー登録・ログイン（JWT認証）と、ユーザーごとのデータ分離</li>
             <li>タスクのCRUD（追加・その場編集・削除・完了切替）</li>
             <li>状態フィルタと期間フィルタ（今日・週間・月間・すべて）、ページネーション</li>
-            <li>進行中・完了の件数表示と、モバイル対応UI・基本PWA（ホーム画面追加）</li>
+            <li>総数・完了数・完了率などの統計表示</li>
             <li>React + Tailwind CSSのUIと、Express + MongooseのREST API</li>
-            <li>オンライン講座（MTikCode）の課題をもとに開発し、MongoDB Atlasへの接続・サーバーレス対応・アカウント機能・モバイル最適化を自分一人で追加実装</li>
+            <li>オンライン講座（MTikCode）の課題をもとに開発し、MongoDB Atlasへの接続・サーバーレス対応・アカウント機能を自分一人で追加実装</li>
           </ul>
           <p class="work-kufu"><strong>工夫した点：</strong>開発中、データベースに接続できない場合にサンプルデータが表示され、本物のデータと区別できない問題がありました。原因を確認し、接続できないときはサンプルを表示せず、サーバーの状態を正直に知らせる形（503を返す）に直しました。あわせて、取得・更新・削除のすべてをログインユーザー単位で制限し、他のユーザーのタスクにアクセスできないようにしました。</p>
-          <p class="tech">使用技術： React / Node.js / Express / MongoDB（Mongoose） / Tailwind CSS / Vite / JWT / PWA（Manifest）</p>
+          <p class="tech">使用技術： React / Node.js / Express / MongoDB（Mongoose） / Tailwind CSS / Vite / JWT</p>
           <div class="work-links">
             <a class="btn btn-primary btn-small" href="https://todoxm-app.vercel.app" target="_blank" rel="noopener">デモを使う</a>
             <a class="btn btn-ghost btn-small" href="https://github.com/nghiamarzc05-hue/TodoXM-app" target="_blank" rel="noopener">GitHubで見る</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card reveal">
+        <div class="work-media"><img src="images/firstfeels-app.jpg" alt="「初めての気持ち」を記録するWebアプリ「FirstFeels」の画面" loading="lazy"></div>
+        <div class="work-body">
+          <p class="work-tag">フルスタック開発 ・ 個人開発（オリジナル企画）</p>
+          <h3>「初めての気持ち」を記録するWebアプリ「FirstFeels」</h3>
+          <p>TodoXM-appの開発でMERNスタックを学んだことをきっかけに、自分で企画したオリジナルアプリです。初めて何かを体験するとき、体験前に想像していた気持ちと、体験した実際の気持ちを「前／後」のペアで記録できます。時間が経ってから「後」の気持ちを書き足し、初めての感覚がどう変わったかを振り返ることができます。日記と支出管理、他の人の「初めて」を読める共有ライブラリも備えています。</p>
+          <ul class="work-points">
+            <li>企画・設計を自分で行い、MERNスタックで実装。TodoXM-appで学んだアカウント機能を土台にした</li>
+            <li>「前／後」ペアの記録と、期限が来たカードに「後」を書くリマインド表示</li>
+            <li>感情の変化をグラフで表示（4週間・月別・テーマ別）</li>
+            <li>日記（1日1件、写真付き）と支出管理（円表示、月次の集計）</li>
+            <li>共有ライブラリ（テーマ別フィルタ、いいね、自由文の返信）</li>
+          </ul>
+          <p class="work-kufu"><strong>工夫した点：</strong>本音の気持ちは公開前提では書きにくいため、記録はデフォルトで非公開にし、共有はカードごとに本人が選ぶ設計にしました。特に支出データには共有の仕組み自体を作らず、他のユーザーから一切アクセスできないように分離しています。</p>
+          <p class="tech">使用技術： React / Node.js / Express / MongoDB（Mongoose） / JWT / Vite / PWA</p>
+          <div class="work-links">
+            <a class="btn btn-primary btn-small" href="https://firstfeels.vercel.app" target="_blank" rel="noopener">デモを使う</a>
           </div>
         </div>
       </article>
@@ -151,7 +172,7 @@
             <li>Java（学校の中心言語。クラス設計とオブジェクト指向を学習中）</li>
             <li>JavaScript / HTML / CSS（個人開発で使用）</li>
             <li>Python（Pygameで2D RPG「Đấu Trường Thú」を開発）</li>
-            <li>React / Node.js / Express / MongoDB（MERNスタックでタスク管理アプリを公開）</li>
+            <li>React / Node.js / Express / MongoDB（MERNスタックでWebアプリを2本公開）</li>
             <li>Webアプリ制作（学校の授業でWebアプリ開発を実践中）</li>
             <li>アルゴリズムとデータ構造を学習中</li>
           </ul>
@@ -223,7 +244,7 @@
     <div class="container">
       <h2 class="section-title">Tóm tắt (Tiếng Việt)</h2>
       <div class="about-text reveal">
-        <p>Tôi là Nghĩa (Tran Le Hieu Nghia), sinh viên ngành Web/App tại trường chuyên môn công nghệ thông tin ở Tokyo, dự kiến tốt nghiệp tháng 3/2028, định hướng trở thành kỹ sư phát triển Web (nguyện vọng 1), lập trình viên game là nguyện vọng 2. Ở trường tôi học Java là chính, ngoài giờ tôi tự làm và công khai các dự án cá nhân: game nông trại 2D chạy trên trình duyệt (tự lưu trong máy, đồng bộ Firebase khi đăng nhập), game nhập vai 2D bằng Python/Pygame, ứng dụng học từ vựng tiếng Anh dạng PWA và ứng dụng quản lý công việc full-stack MERN có tài khoản người dùng. Hiện tôi đang học thêm Unity để làm mini game. Tiếng Nhật đạt JLPT N2, hiện đang sống và học tập tại Nhật Bản.</p>
+        <p>Tôi là Nghĩa (Tran Le Hieu Nghia), sinh viên ngành Web/App tại trường chuyên môn công nghệ thông tin ở Tokyo, dự kiến tốt nghiệp tháng 3/2028, định hướng trở thành kỹ sư phát triển Web (nguyện vọng 1), lập trình viên game là nguyện vọng 2. Ở trường tôi học Java là chính, ngoài giờ tôi tự làm và công khai các dự án cá nhân: game nông trại 2D chạy trên trình duyệt (tự lưu trong máy, đồng bộ Firebase khi đăng nhập), game nhập vai 2D bằng Python/Pygame, ứng dụng học từ vựng tiếng Anh dạng PWA và ứng dụng quản lý công việc full-stack MERN có tài khoản người dùng, và FirstFeels — ứng dụng ghi lại "cảm giác lần đầu" do tôi tự lên ý tưởng sau khi học MERN. Hiện tôi đang học thêm Unity để làm mini game. Tiếng Nhật đạt JLPT N2, hiện đang sống và học tập tại Nhật Bản.</p>
       </div>
     </div>
   </section>
