@@ -33,9 +33,11 @@ a { color: var(--accent); text-decoration: none; }
   border-bottom: 1px solid var(--border);
 }
 .header-inner { display: flex; justify-content: space-between; align-items: center; height: 60px; }
-.logo { font-weight: 700; font-size: 1.15rem; color: var(--text); }
+.logo { font-weight: 700; font-size: 1.15rem; color: var(--text); white-space: nowrap; flex-shrink: 0; }
 .logo-dot { color: var(--accent-2); }
-.nav a { color: var(--muted); margin-left: 22px; font-size: 0.95rem; }
+.nav { display: flex; }
+.nav a { color: var(--muted); margin-left: 22px; font-size: 0.95rem; white-space: nowrap; }
+section[id] { scroll-margin-top: 76px; }
 .nav a:hover { color: var(--text); }
 
 /* Hero */
@@ -147,8 +149,18 @@ a { color: var(--accent); text-decoration: none; }
   .hero { padding: 56px 0 48px; }
   .hero h1 { font-size: 2.2rem; }
   .skill-grid { grid-template-columns: 1fr; }
-  .nav a { margin-left: 14px; font-size: 0.88rem; }
+  .logo { font-size: 1.05rem; }
+  .nav a { margin-left: 12px; font-size: 0.85rem; }
   .work-card { padding: 22px; }
   .work-media { margin: -22px -22px 18px; }
   .profile-list div { flex-direction: column; gap: 2px; }
+}
+
+@media (max-width: 460px) {
+  .header-inner {
+    height: auto; padding: 10px 0;
+    flex-direction: column; align-items: flex-start; gap: 4px;
+  }
+  .nav a:first-child { margin-left: 0; }
+  section[id] { scroll-margin-top: 96px; }
 }
