@@ -14,7 +14,7 @@
 
 ## 担当範囲
 
-個人制作のため、構成・デザイン・文章・実装まで全て一人で担当しています。掲載作品は次の5本です。
+個人制作のため、構成・デザイン・文章・テストは自分で担当し、実装はAIの支援を受けました。掲載作品は次の5本です。
 
 - **2D農場RPG「Nông Trại Miền Tây」**（卒業制作）— https://github.com/nghiamarzc05-hue/game_bat_thu
 - **英語フラッシュカードアプリ「Flashcard English Master」** — https://github.com/nghiamarzc05-hue/english-flashcard-app
