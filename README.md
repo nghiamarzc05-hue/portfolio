@@ -4,7 +4,7 @@
 
 早稲田文理専門学校 Web・アプリ学科、Webエンジニア志望（第1志望）・ゲームプログラマ志望（第2志望）のギア（Tran Le Hieu Nghia）の就活用ポートフォリオサイトです。
 
-- **公開ページ:** https://nghiamarzc05-hue.github.io/portfolio/
+- **公開ページ:** https://tranlehieunghia.dev
 - **GitHub:** https://github.com/nghiamarzc05-hue
 - **連絡先:** tlehieunghia@gmail.com
 
